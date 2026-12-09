@@ -15,5 +15,5 @@ group :development, :test do
   gem "simplecov", "~> 1.0", require: false
   gem "sorbet-runtime"
   gem "vcr", "~> 6.3"
-  gem "webmock", "~> 3.23"
+  gem "webmock", "~> 4.0"
 end
